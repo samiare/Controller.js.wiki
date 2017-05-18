@@ -2,7 +2,7 @@
 
 A zero-indexed list of gamepads currently connected.
 
-Indices are *not necessarily* consecutive, but do represent a gamepad's index when calling [[`Controller.getController()`|Controller.getController(]]) or getting a gamepads's [[`id`|id]].
+Indices are *not necessarily* consecutive, but do represent a gamepad's index when calling [[`Controller.getController()`|Controller.getController()]]or getting a gamepads's [[`id`|id]].
 
 
 ### Example

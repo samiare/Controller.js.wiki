@@ -6,7 +6,7 @@ The `Controller` object controls global aspects of **Controller.js**, such as fi
 → [[`Controller.controllerCount`|Controller.controllerCount]]  
 
 ### Methods
-→ [[`Controller.search()`|Controller.search(]])  
-→ [[`Controller.getController()`|Controller.getController(]])  
-→ [[`Controller.watchAll()`|Controller.watchAll(]])  
-→ [[`Controller.unwatchAll()`|Controller.unwatchAll(]])  
+→ [[`Controller.search()`|Controller.search()]] 
+→ [[`Controller.getController()`|Controller.getController()]] 
+→ [[`Controller.watchAll()`|Controller.watchAll()]] 
+→ [[`Controller.unwatchAll()`|Controller.unwatchAll()]] 

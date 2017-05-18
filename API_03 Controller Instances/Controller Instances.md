@@ -9,5 +9,5 @@ Controller instances represent individual gamepads.
 → [[`.name`|name]]  
 
 ### Methods
-→ [[`.watch()`|watch(]])  
-→ [[`.unwatch()`|unwatch(]])  
+→ [[`.watch()`|watch()]] 
+→ [[`.unwatch()`|unwatch()]] 
