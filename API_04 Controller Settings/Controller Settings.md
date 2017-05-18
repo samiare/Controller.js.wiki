@@ -4,6 +4,6 @@ Controller settings have various effects on connected gamepads. They can be set,
 → **[[List of Settings|List of Settings]]**  
 
 ### Methods
-→ [[`settings.list()`|settings.list()]] 
-→ [[`settings.clear()`|settings.clear()]] 
-→ [[`settings.update()`|settings.update()]] 
+→ `[[settings.list()|settings.list()]]` 
+→ `[[settings.clear()|settings.clear()]]` 
+→ `[[settings.update()|settings.update()]]` 

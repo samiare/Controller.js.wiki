@@ -1,6 +1,6 @@
 *Listens for new controllers.*
 
-The `Controller.search()` method begins polling for new gamepads. As they are connected, they will each dispatch a [[`gc.controller.found`|Controller Events#gccontrollerfound]] event to the `window` object of the DOM.
+The `Controller.search()` method begins polling for new gamepads. As they are connected, they will each dispatch a `[[gc.controller.found|Controller Events#gccontrollerfound]]` event to the `window` object of the DOM.
 
 
 # Arguments

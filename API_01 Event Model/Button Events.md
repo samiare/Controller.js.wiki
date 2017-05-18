@@ -4,7 +4,7 @@ Event | Fires when…
 `gc.button.hold` | …a button is being held. Will fire continuously until it is released.
 `gc.button.release` | …a button is released.
 
-These events pass a [[`Button`|#button-objects]] instance to the `detail` property of the `Event` object.
+These events pass a `[[Button|#button-objects]]` instance to the `detail` property of the `Event` object.
 
 
 ### Example
