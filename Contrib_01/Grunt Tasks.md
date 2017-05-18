@@ -2,11 +2,11 @@
 
 A handful of Grunt tasks to validate and build the **Controller.js** libraries.
 
-→ [[Building all files|#building-all-files]]  
-→ [[Building only the main library|#building-only-the-main-library]]  
-→ [[Building only the layouts add-on|#building-only-the-layouts-add-on]]  
-→ [[Validating javascript|#validating-javascript]]  
-→ [[Creating the example site|#creating-the-example-site]]  
+→ [Building all files](#building-all-files)  
+→ [Building only the main library](#building-only-the-main-library)  
+→ [Building only the layouts add-on](#building-only-the-layouts-add-on)  
+→ [Validating javascript](#validating-javascript)  
+→ [Creating the example site](#creating-the-example-site)  
 
 ## Building all files
 

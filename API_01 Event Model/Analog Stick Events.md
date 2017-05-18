@@ -5,7 +5,7 @@ Event | Fires when…
 `gc.analog.change` | …an analog stick's position changes. Similar to `gc.analog.hold`, but does not fire when the stick is away from center but the position hasn't changed.
 `gc.analog.end` | …an analog stick returns to center.
 
-These events pass an [[AnalogStick|#analogstick-objects]] instance to the `detail` property of the `Event` object.
+These events pass an [AnalogStick](#analogstick-objects) instance to the `detail` property of the `Event` object.
 
 ### Example
 
