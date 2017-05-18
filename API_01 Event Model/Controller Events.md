@@ -10,7 +10,7 @@ The found event fires after a gamepad is connected and has been initialized. Dep
 
 This event passes the following to the `detail` property of the `Event` object:
 
-* `controller`: The `[[Controller|Controller Instances]]` instance.
+* `controller`: The [[Controller|Controller Instances]] instance.
 * `id`: The [[controller id|id]].
 * `index`: The [[controller index|index]].
 * `timestamp`: When the controller was initialized, in Unix time.

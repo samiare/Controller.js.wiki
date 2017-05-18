@@ -2,7 +2,7 @@ The global `Controller()` object and each controller instance get an instance of
 
 Individual ettings can be accessed and updated directly as attributes of the `globalSettings` or `settings` attribute[[<sup>1</sup>|#notes]].
 
-→ Read about the `[[available settings|List of Settings]]`.
+→ Read about the [[available settings|List of Settings]].
 
 ### Example
 
