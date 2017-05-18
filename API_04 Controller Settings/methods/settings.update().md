@@ -7,8 +7,8 @@
 
 Argument | Type | Description
 :------- | :--: | :----------
-`setting` | `String` | The [setting](List of Settings) to be updated.
-`value` | *varies*[<sup>1</sup>](#notes) | New value of setting.
+`setting` | `String` | The [[setting|List of Settings]] to be updated.
+`value` | *varies*[[<sup>1</sup>|#notes]] | New value of setting.
 
 ### Examples
 
@@ -27,7 +27,7 @@ Controller.getController(0).settings.update('useAnalogAsDpad', 'left');
 
 Argument | Type | Description
 :------- | :--: | :----------
-`settingList` | `Object` | A list of `setting`/`value`[<sup>1</sup>](#notes) pairs to be updated.
+`settingList` | `Object` | A list of `setting`/`value`[[<sup>1</sup>|#notes]] pairs to be updated.
 
 ### Examples
 

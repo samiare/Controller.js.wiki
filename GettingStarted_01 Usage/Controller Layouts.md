@@ -48,27 +48,27 @@ It is possible for controllers to have more buttons than are listed here. In tha
 [comment]: # (Section 2)
 # Layouts
 
-The base **Controller.js** library defines one controller layout—the Standard Layout—which is based on the [W3C's Standard Gamepad](http://www.w3.org/TR/gamepad/#remapping).
+The base **Controller.js** library defines one controller layout—the Standard Layout—which is based on the [[W3C's Standard Gamepad|http://www.w3.org/TR/gamepad/#remapping]].
 
 
 ## Standard Layout
 
 The Standard layout is the default for any controller who's Gamepad API `Gamepad` object has it's `mapping` attribute's value set to `"standard"`.
 
-Most controllers conforming to this layout will support most of the [named inputs](#input-names), but that is not guaranteed. They may also report extra buttons.
+Most controllers conforming to this layout will support most of the [[named inputs|#input-names]], but that is not guaranteed. They may also report extra buttons.
 
 ### Gamepads known to conform to the Standard layout:
 *(this list is incomplete)*
 
 * Playstation 3 Controller
 * Playstation 4 Controller
-* Xbox One Wired Controller[<sup>1</sup>](#notes) — *Windows*
+* Xbox One Wired Controller[[<sup>1</sup>|#notes]] — *Windows*
 
 ## Other Layouts
 
 **Controller.layouts.js** offers the following additional layout (with a goal of adding more over time):
 
-* Xbox One Wired Controller[<sup>1</sup>](#notes) — *Mac* (using the [XBox 360 Controller Driver](https://github.com/360Controller/360Controller/))
+* Xbox One Wired Controller[[<sup>1</sup>|#notes]] — *Mac* (using the [[XBox 360 Controller Driver|https://github.com/360Controller/360Controller/]])
 
 Documentation on creating layouts for other non-standard gamepads will be coming in the future.
 

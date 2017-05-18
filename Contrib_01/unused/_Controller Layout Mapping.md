@@ -1,8 +1,8 @@
 The Gamepad API identifies buttons and axes by their position in an array. To make recognizing inputs more human-friendly, GamepadController gives each button and analog stick a name.
 
-The GamepadController base library includes one mapping, the [Standard Mapping](Controller Layout Mapping#standard-mapping), which conforms to the [W3C's "Standard Gamepad"](https://w3c.github.io/gamepad/#remapping) recommendation. Other's can be found in the `gamepad.mappings.js` file.
+The GamepadController base library includes one mapping, the [[Standard Mapping|Controller Layout Mapping#standard-mapping]], which conforms to the [[W3C's "Standard Gamepad"|https://w3c.github.io/gamepad/#remapping]] recommendation. Other's can be found in the `gamepad.mappings.js` file.
 
-→ [Creating a custom layout map](Custom Layout Maps)
+→ [[Creating a custom layout map|Custom Layout Maps]]
 
 
 # Standard Mapping

@@ -93,7 +93,7 @@ console.log(controller.settings.useAnalogAsDpad);
 >> "both"
 ```
 
-→ Learn about **[settings](Configuring Settings)**.
+→ Learn about **[[settings|Configuring Settings]]**.
 
 
 [comment]: # (Section 3)

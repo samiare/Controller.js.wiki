@@ -1,7 +1,7 @@
 [comment]: # (Intro)
 Controllers have a series of settings that can have various effects on them.
 
-**→ [Settings List](List of Settings)**
+**→ [[Settings List|List of Settings]]**
 
 
 [comment]: # (Section 1)
@@ -61,7 +61,7 @@ controller.settings.update({
 
 ### Directly Setting a Value
 
-A setting can be reset to it's default value by setting it to `"default"`. It can be cleared by setting it to `undefined`. For [global settings](#single-controller-settings-vs-global-settings), these are functionally the same. For individual settings the difference is that `undefined` makes it fall back to the global setting and `"default"` makes sure it is set to it's defaul value, even when the global setting is not.
+A setting can be reset to it's default value by setting it to `"default"`. It can be cleared by setting it to `undefined`. For [[global settings|#single-controller-settings-vs-global-settings]], these are functionally the same. For individual settings the difference is that `undefined` makes it fall back to the global setting and `"default"` makes sure it is set to it's defaul value, even when the global setting is not.
 
 ```javascript
 var controller = Controller.getController(0);
@@ -80,7 +80,7 @@ console.log(controller.settings.useAnalogAsDpad);
 
 ### Using the `clear()` Method
 
-The `clear()` method will clear all controller settings. In practice, this means that each controller setting will fall back to the [global version](#single-controller-settings-vs-global-settings) of that setting. This method works slightly different on [global settings](#behavior-differences).
+The `clear()` method will clear all controller settings. In practice, this means that each controller setting will fall back to the [[global version|#single-controller-settings-vs-global-settings]] of that setting. This method works slightly different on [[global settings|#behavior-differences]].
 
 ```javascript
 var controller = Controller.getController(0);

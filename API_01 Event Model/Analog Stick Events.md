@@ -5,7 +5,7 @@ Event | Fires when…
 `gc.analog.change` | …an analog stick's position changes. Similar to `gc.analog.hold`, but does not fire when the stick is away from center but the position hasn't changed.
 `gc.analog.end` | …an analog stick returns to center.
 
-These events pass an [`AnalogStick`](#analogstick-objects) instance to the `detail` property of the `Event` object.
+These events pass an [[`AnalogStick`|#analogstick-objects]] instance to the `detail` property of the `Event` object.
 
 ### Example
 
@@ -45,7 +45,7 @@ An `AnalogStick` object represents an analog stick input's state.
 
 Name | Type | Description
 :--: | :--: | :----------
-`controllerIndex `| `Int` | The [index](index) of the controller.
+`controllerIndex `| `Int` | The [[index|index]] of the controller.
 `time` | `Int` | A `DOMHighResTimeStamp` representing when the analog stick was updated.
 `name` | `String` | The name of the analog stick.
 `position.x` | `Float` | A number between `-1` (left) and `1` (right), indicating the x-axis position of the analog stick.
@@ -53,7 +53,7 @@ Name | Type | Description
 `angle.degrees` | `Float`/`NaN` | A number between `0` and `360` indicating the angle in degrees the analog stick is pressed, or `NaN` if the stick is at origin.
 `angle.radians` | `Float`/`NaN` | A number between `0` and `~6.283` ( 2π ) indicating the angle in radians the analog stick is pressed, or `NaN` if the stick is at origin.
 
-Be aware that the [recommended method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN#The_necessity_of_an_isNaN_function) of checking whether a value is `NaN` is to use the `isNaN()` function.
+Be aware that the [[recommended method|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN#The_necessity_of_an_isNaN_function]] of checking whether a value is `NaN` is to use the `isNaN()` function.
 
 ### Example
 

@@ -1,6 +1,6 @@
 *Gets a gamepad by it's index.*
 
-**Returns:** A [`Controller`](Controller Instances) instance.
+**Returns:** A [[`Controller`|Controller Instances]] instance.
 
 The `Controller.getController()` method takes an index and returns a reference to the gamepad at that index. If no gamepad is found at the index, it returns `undefined`.
 

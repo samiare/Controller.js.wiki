@@ -2,7 +2,7 @@
 
 Returns all of the buttons and analog sticks of the gamepad.
 
-Values for buttons are represented as [`Button` objects](Button Events#button-objects) and for analog sticks as [`AnalogStick` objects](Analog Stick Events#analogstick-objects).
+Values for buttons are represented as [[`Button` objects|Button Events#button-objects]] and for analog sticks as [[`AnalogStick` objects|Analog Stick Events#analogstick-objects]].
 
 ### Example
 

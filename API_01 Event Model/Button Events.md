@@ -4,7 +4,7 @@ Event | Fires when…
 `gc.button.hold` | …a button is being held. Will fire continuously until it is released.
 `gc.button.release` | …a button is released.
 
-These events pass a [`Button`](#button-objects) instance to the `detail` property of the `Event` object.
+These events pass a [[`Button`|#button-objects]] instance to the `detail` property of the `Event` object.
 
 
 ### Example
@@ -45,7 +45,7 @@ A `Button` represent a button input's state.
 
 Name | Type | Description
 :--: | :--: | :----------
-`controllerIndex`| `Int` | The [index](index) of the controller.
+`controllerIndex`| `Int` | The [[index|index]] of the controller.
 `time` | `Int` | A `DOMHighResTimeStamp` representing when the button was updated.
 `name` | `String` | The name of the button.
 `pressed` | `Bool` | Whether the button is pressed or not.

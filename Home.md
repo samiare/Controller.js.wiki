@@ -27,24 +27,24 @@ A challenge of working with gamepads is the number and variety of devices that e
 [comment]: # (GettingStarted_00)
 # Getting Started
 
-→ **[Setup](Setup)**  
-→ **[Buttons & Analog Sticks](Buttons and Analog Sticks)**  
-→ **[Controller Layouts](Controller Layouts)**  
-→ **[Configuring Settings](Configuring Settings)**  
+→ **[[Setup|Setup]]**  
+→ **[[Buttons & Analog Sticks|Buttons and Analog Sticks]]**  
+→ **[[Controller Layouts|Controller Layouts]]**  
+→ **[[Configuring Settings|Configuring Settings]]**  
 
 
 [comment]: # (API_00)
 # Explore The API
 
-→ **[Event Model](Event Model)**  
-→ **[The Controller Object](The Controller Object)**  
-→ **[Controller Instances](Controller Instances)**  
-→ **[Controller Settings](Controller Settings)**  
+→ **[[Event Model|Event Model]]**  
+→ **[[The Controller Object|The Controller Object]]**  
+→ **[[Controller Instances|Controller Instances]]**  
+→ **[[Controller Settings|Controller Settings]]**  
 
 
 [comment]: # (Contrib_00)
 # Contributing *(in progress)*
 
-→ **[Grunt Tasks](Grunt Tasks)**  
+→ **[[Grunt Tasks|Grunt Tasks]]**  
 → ~~Registering Settings~~  
 → ~~Creating Layout Maps~~  

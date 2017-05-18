@@ -22,8 +22,8 @@ window.addEventListener('gc.button.press', function(event) {
 >>     value: 1
 >> }
 ```
-**→ [All Button Events](Button Events)**  
-**→ [Details about `Button` objects](Button Events#button-objects)**  
+**→ [[All Button Events|Button Events]]**  
+**→ [[Details about `Button` objects|Button Events#button-objects]]**  
 
 ```javascript
 // Analog Stick start movement event
@@ -40,8 +40,8 @@ window.addEventListener('gc.analog.start', function(event) {
 >>     angle: { degrees: 180, radians: 3.142 }
 >> }
 ```
-**→ [All Analog Stick Events](Analog Stick Events)**  
-**→ [Details about `AnalogStick` objects](Analog Stick Events#analogstick-objects)**  
+**→ [[All Analog Stick Events|Analog Stick Events]]**  
+**→ [[Details about `AnalogStick` objects|Analog Stick Events#analogstick-objects]]**  
 
 
 [comment]: # (Section 2)

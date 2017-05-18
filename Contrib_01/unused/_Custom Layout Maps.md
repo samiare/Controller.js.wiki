@@ -138,7 +138,7 @@ Controller.inputMaps.register(customMap);
 
 Unfortunately, sometimes mapping `buttons` and `axes` will be more difficult than pairing a name with an index.
 
-A gamepad might report what we call a button in its list of axes, and because of this might report negative values of it's `value` property (a [button](Input Objects#buttons)'s value may only be between `0` and `1`, whereas [axis](Input Objects#analog-sticks) values are between `-1` and `1`).
+A gamepad might report what we call a button in its list of axes, and because of this might report negative values of it's `value` property (a [[button|Input Objects#buttons]]'s value may only be between `0` and `1`, whereas [[axis|Input Objects#analog-sticks]] values are between `-1` and `1`).
 
 To account for these situations, the `index` may be swapped for an `Associative Array` of values.
 
